@@ -3,7 +3,10 @@ numpy
 matplotlib
 seaborn
 plotly
+scipy
+nbformat
 scikit-learn
+prince
 jupyter
 ydata-profiling
 -e .
